@@ -18,5 +18,5 @@ Before adding this repository to your system, you should remove any old librarie
 
 Afterwards, you can follow the instructions on the [homepage](https://huskyroboticsteam.github.io/ubuntu-repo) to install the Ubuntu repository, and install packages with
 ```bash
-sudo apt install rplidar ublox-linux urg-lidar catch2
+sudo apt install rplidar ublox-linux urg-lidar catch2 hindsight-can
 ```
